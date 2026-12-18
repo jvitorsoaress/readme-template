@@ -1,19 +1,3 @@
-<!--
-  ============================================================================
-  README TEMPLATE — how to use
-  ----------------------------------------------------------------------------
-  1. Find & replace the placeholders:
-       PROJECT_NAME  -> display name of the project
-       OWNER         -> GitHub user/org (e.g. jvitorsoaress)
-       REPO          -> repository name
-  2. Keep only the badges that are true for this project (see BADGES.md).
-     Prefer DYNAMIC badges (CI, coverage, license, release): they update by
-     themselves. Static "build-passing" badges are never verified — avoid them.
-  3. Delete every section marked (optional) that does not apply.
-  4. Remove every <!-- comment --> before publishing.
-  ============================================================================
--->
-
 <div align="center">
 
 # PROJECT_NAME
